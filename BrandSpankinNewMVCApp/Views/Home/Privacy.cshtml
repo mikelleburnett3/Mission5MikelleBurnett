@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Calculate Training Prices";
+}
+<h1>@ViewData["Title"]</h1>
+
+<h2>Calculate Soccer Training Costs</h2>
+<form>
+    <label>Hours of Training:</label>
+    <input id="txtHours" type="number" /> <br/>
+    
+    <label>Hourly Rate ($):</label>
+    <input id="txtRate" value="50" readonly /> <br/>
+    
+    <input type="button" value="Calculate Total" id="btnCalculate"/> <br/>
+    
+    <label>Total Quote:</label>
+    <input id="txtTotal" readonly /> 
+</form>
